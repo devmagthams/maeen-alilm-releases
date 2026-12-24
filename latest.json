@@ -1,0 +1,15 @@
+{
+  "version": "0.14.0",
+  "notes": "• بحث دقيق عند الطلب: الهمزات، والتشكيل، وجزء الكلمة بعلامة *، وتقارب الأسطر وترتيبها\n• سجل البحث، و«ابحث عنه» لأي نص محدد، وحفظ النتائج وتصفيتها بالقسم والقرن\n• استيراد كتب Word بعناوينها وحواشيها، وملفات bok (تجريبي)\n• حذف كتاب من المكتبة مع بقاء تقييداتك، وتصدير الكتاب كاملًا إلى Word\n• الجلسات، ومجلدات الكتب، والتقسيم أفقيًا، والكتاب في نافذة مستقلة\n• مجموعات الكتب صارت ضمن النسخ الاحتياطي",
+  "pub_date": "2026-12-24T03:23:36Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSTZGMEc3WUpsSlhiUDNZQ01zMHNpQTlsTU5wY1YzUnA2SDNwSXQvZHovdVpPbzJWS2RTb1ljeEFHODhGaHdJUnNIa2dGRnRlaFBWcEt3R1VVa0hFcXFya3dEdzYzQlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgyNjE2CWZpbGU6TWFlZW4tQWxJbG1fMC4xNC4wX3g2NC1zZXR1cC5leGUKK0JrKzFHUTlkNFJYQzJGR1g3bHdtR2o0YTJxVXRhL1ZibHc4LzF3VGc2ZForVzcycTFxYTh2bGFVVHh0bHVTc0JKSUZsQWdwalJMUGlCQk9CV2tURFE9PQo=",
+      "url": "https://raw.githubusercontent.com/devmagthams/maeen-alilm-releases/main/Maeen-AlIlm_0.14.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSTZGMEc3WUpsSlhiUDNZQ01zMHNpQTlsTU5wY1YzUnA2SDNwSXQvZHovdVpPbzJWS2RTb1ljeEFHODhGaHdJUnNIa2dGRnRlaFBWcEt3R1VVa0hFcXFya3dEdzYzQlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgyNjE2CWZpbGU6TWFlZW4tQWxJbG1fMC4xNC4wX3g2NC1zZXR1cC5leGUKK0JrKzFHUTlkNFJYQzJGR1g3bHdtR2o0YTJxVXRhL1ZibHc4LzF3VGc2ZForVzcycTFxYTh2bGFVVHh0bHVTc0JKSUZsQWdwalJMUGlCQk9CV2tURFE9PQo=",
+      "url": "https://raw.githubusercontent.com/devmagthams/maeen-alilm-releases/main/Maeen-AlIlm_0.14.0_x64-setup.exe"
+    }
+  }
+}
